@@ -1,0 +1,69 @@
+[08:38:46] OK   | run started, log = run_log_2026-07-31_08-38-46.txt
+
+========================================================
+[STAGE] LOAD masters
+========================================================
+[08:39:27] OK   | SOH loaded 30813 style-sizes from latest_soh.xlsx
+[08:39:27] OK   | season resolved: 13218 styles (SOH 13128, PO 66, Sales 24)
+
+========================================================
+[STAGE] BUNDLE ALL
+========================================================
+[08:39:28] OK   | ledger built 43,372 rows, 10,794 in-stock style-months (ROS on avg inventory, capped 10.0)
+[08:39:32] OK   | tags resolved: 1010 perennial, 2630 new, 27 untagged
+
+========================================================
+[STAGE] ROS (sell-through %)
+========================================================
+[08:39:52] OK   | ROS: style 3666, style-size 8042 (normal 2108, supply-constrained 2163, excluded 3771); PO dates: 17,730 on real delivery dates, 2,008 on fallbacks
+[08:39:56] OK   | HERO scored on composite: 1010 styles, factor mean 1.000
+[08:40:00] OK   | EMERGING scored on composite: 858 styles, factor mean 1.000
+[08:40:04] OK   | EMERGING scored on composite: 1772 styles, factor mean 1.000
+[08:40:08] OK   | reorder probability: 4,271 style-sizes over 15 windows, median 0.13
+[08:40:12] OK   | quantity v4: 4245 style-sizes | conditional total 37,765 units, EXPECTED total 10,648 units (500 used demand-minus-stock)
+[08:40:12] OK   | DRR/DOH for 836 style-sizes sent in last 2mo (inventory = delivered - sold, floored at 0; DRR as of 2026-04, partial 2026-05 excluded)
+[08:40:12] OK   | supply gap: 20 style-sizes selling at Myntra with no Globus stock
+
+========================================================
+[STAGE] BUNDLE SOR
+========================================================
+[08:40:13] OK   | ledger built 43,292 rows, 10,519 in-stock style-months (ROS on avg inventory, capped 10.0)
+[08:40:18] OK   | tags resolved: 980 perennial, 2628 new, 27 untagged
+
+========================================================
+[STAGE] ROS (sell-through %)
+========================================================
+[08:40:36] OK   | ROS: style 3634, style-size 8003 (normal 1933, supply-constrained 2136, excluded 3934); PO dates: 15,720 on real delivery dates, 1,970 on fallbacks
+[08:40:39] OK   | HERO scored on composite: 980 styles, factor mean 1.001
+[08:40:42] OK   | EMERGING scored on composite: 857 styles, factor mean 1.000
+[08:40:45] OK   | EMERGING scored on composite: 1771 styles, factor mean 1.000
+[08:40:48] OK   | reorder probability: 4,065 style-sizes over 12 windows, median 0.17
+[08:40:54] OK   | quantity v4: 4039 style-sizes | conditional total 31,564 units, EXPECTED total 9,801 units (375 used demand-minus-stock)
+[08:40:54] OK   | DRR/DOH for 1071 style-sizes sent in last 2mo (inventory = delivered - sold, floored at 0; DRR as of 2026-04, partial 2026-05 excluded)
+[08:40:54] OK   | supply gap: 183 style-sizes selling at Myntra with no Globus stock
+
+========================================================
+[STAGE] BUNDLE MNOW
+========================================================
+[08:40:54] OK   | ledger built 4,021 rows, 1,161 in-stock style-months (ROS on avg inventory, capped 10.0)
+[08:40:59] OK   | tags resolved: 281 perennial, 81 new, 0 untagged
+
+========================================================
+[STAGE] ROS (sell-through %)
+========================================================
+[08:41:02] OK   | ROS: style 362, style-size 1011 (normal 605, supply-constrained 68, excluded 338); PO dates: 2,010 on real delivery dates, 38 on fallbacks
+[08:41:02] OK   | HERO scored on composite: 281 styles, factor mean 1.002
+[08:41:03] OK   | constant signals skipped, weight redistributed: ['supply_shortfall', 'po_trend']
+[08:41:03] OK   | EMERGING scored on composite: 38 styles, factor mean 1.020
+[08:41:03] OK   | constant signals skipped, weight redistributed: ['supply_shortfall']
+[08:41:03] OK   | EMERGING scored on composite: 43 styles, factor mean 1.017
+[08:41:03] OK   | reorder probability: 673 style-sizes over 8 windows, median 0.38
+[08:41:03] OK   | constant signals skipped, weight redistributed: ['supply_shortfall']
+[08:41:04] OK   | quantity v4: 673 style-sizes | conditional total 11,122 units, EXPECTED total 3,957 units (327 used demand-minus-stock)
+[08:41:04] OK   | DRR/DOH for 347 style-sizes sent in last 2mo (inventory = delivered - sold, floored at 0; DRR as of 2026-03, partial 2026-04 excluded)
+[08:41:04] OK   | supply gap: 1 style-sizes selling at Myntra with no Globus stock
+
+========================================================
+[STAGE] READY
+========================================================
+[08:44:34] OK   | replenishment push: 389 lines, 7,974 units shippable now
